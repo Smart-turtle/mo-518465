@@ -1,0 +1,6 @@
+*.aux
+*.out
+*.log
+*.zip
+__pycache__/
+density/end-*.png
